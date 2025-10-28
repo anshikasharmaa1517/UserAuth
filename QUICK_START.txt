@@ -1,0 +1,30 @@
+Django REST API - Quick Start Guide
+=====================================
+
+OPTION 1: Docker Setup (Recommended)
+-------------------------------------
+# 1. Stop any existing containers
+docker-compose down -v
+
+# 2. Build and start everything
+docker-compose up --build
+
+This will:
+- Start PostgreSQL database
+- Create 'nextbigdb' database automatically
+- Run Django migrations
+- Start API server on http://localhost:8000
+
+OPTION 2: Local Development (Already Running)
+--------------------------------------------
+# Your local server is already running with SQLite
+# Just use: http://localhost:8000
+
+Test the API:
+-------------
+1. Visit: http://localhost:8000/
+2. Register: POST http://localhost:8000/api/register/
+3. Login: POST http://localhost:8000/api/login/
+4. Profile: GET http://localhost:8000/api/profile/
+
+For details, see: DATABASE_SETUP.md
